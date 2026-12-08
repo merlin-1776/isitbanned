@@ -10,6 +10,10 @@ banReasons:
   - "Drug Use"
   - "Sexual Content"
 banLocations:
+  - state: "Idaho"
+    district: "Twin Falls School District"
+    year: 2026
+    sourceUrl: "https://www.kivitv.com/twin-falls/twin-falls-school-district-reviewing-more-than-100-challenged-library-books-over-content-concerns"
   - state: "Utah"
     district: "Utah public schools (statewide)"
     sourceUrl: "https://www.sltrib.com/news/education/2026/11/18/utah-school-book-ban-list-reaches/"

@@ -9,6 +9,10 @@ banReasons:
   - "Sexual Content"
   - "Violence"
 banLocations:
+  - state: "Pennsylvania"
+    district: "Elizabethtown Area School District"
+    year: 2026
+    sourceUrl: "https://local21news.com/news/local/elizabethtown-area-school-district-removes-library-books-for-explicit-sexual-content-lancaster-county-pa-pennsylvania-education-board-age-appropriate-middle-high-school-student"
   - state: "Utah"
     district: "Utah public schools (statewide)"
     sourceUrl: "https://www.sltrib.com/news/education/2026/11/18/utah-school-book-ban-list-reaches/"

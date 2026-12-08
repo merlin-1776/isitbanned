@@ -10,6 +10,10 @@ banReasons:
   - "Violence"
   - "Occult/Witchcraft"
 banLocations:
+  - state: "Pennsylvania"
+    district: "Elizabethtown Area School District"
+    year: 2026
+    sourceUrl: "https://local21news.com/news/local/elizabethtown-area-school-district-removes-library-books-for-explicit-sexual-content-lancaster-county-pa-pennsylvania-education-board-age-appropriate-middle-high-school-student"
   - state: "Texas"
     district: "Keller ISD"
     year: 2022

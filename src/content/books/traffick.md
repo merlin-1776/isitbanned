@@ -11,6 +11,10 @@ banReasons:
   - "Drug/Alcohol Use"
   - "Language"
 banLocations:
+  - state: "Idaho"
+    district: "Twin Falls School District"
+    year: 2026
+    sourceUrl: "https://www.kivitv.com/twin-falls/twin-falls-school-district-reviewing-more-than-100-challenged-library-books-over-content-concerns"
   - state: "Florida"
     district: "Citrus County School District"
     year: 2025

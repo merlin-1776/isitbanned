@@ -9,6 +9,10 @@ banReasons:
   - "Profanity"
   - "Sexual Content"
 banLocations:
+  - state: "North Carolina"
+    district: "Ashe County Schools (middle school)"
+    year: 2026
+    sourceUrl: "https://thekeyobserver.substack.com/p/ashe-school-board-pulls-challenged"
   - state: "Utah"
     district: "Utah public schools (statewide)"
     year: 2026
